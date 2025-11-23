@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: solace-example
+
+solace:
+    hostUrl: "tcp://localhost:55554"
+    vpnName: "default"
+    userName: "admin"
+    password: "admin"
+    reconnectionAttempts: "20"
+    connectionRetriesPerHost: "5"
+    topicName: "solace/samples/java/direct/pub/"
+
+activemq:
+  hostUrl: "tcp://localhost:61616"
+  userName: "artemis"
+  password: "artemis"

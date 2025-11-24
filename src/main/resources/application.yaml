@@ -15,3 +15,8 @@ activemq:
   hostUrl: "tcp://localhost:61616"
   userName: "artemis"
   password: "artemis"
+
+amqp:
+  hostUrl: "amqp://localhost:5672"
+  userName: "admin"
+  password: "admin"

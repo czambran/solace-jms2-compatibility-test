@@ -3,7 +3,12 @@
 
 This project uses Jakarta Messaging 3.0 which is API-equivalent to JMS 2.0
 
-To prove that the code leverages the correct JMS/Jakarta Messaging APIs, it exercises the same functions using both the Solace Connection Factory and ActiveMQ Connection Factory.
+To prove that the code leverages the correct JMS/Jakarta Messaging APIs, 
+it exercises the same functions using both the Solace Connection Factory 
+and ActiveMQ Artemis Connection Factory.
+
+There are also tests to use the Qpid JMS library that has better support for
+JMS 2.0 to publish messages to Solace leveraging the AMQP wire protocol
 
 ## Prerequisites:
 1. Solace broker running on the default ports
